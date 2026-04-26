@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Balungao, Pangasinan — Official LGU Website</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════ NAV ═══════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <div class="seal">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="30" cy="30" r="28" fill="#2D5A1B" stroke="#C9A227" stroke-width="2"/>
+            <circle cx="30" cy="30" r="22" fill="none" stroke="#C9A227" stroke-width="1"/>
+            <text x="30" y="20" text-anchor="middle" fill="#C9A227" font-size="5" font-family="serif" font-weight="bold">BAYAN NG</text>
+            <text x="30" y="30" text-anchor="middle" fill="#fff" font-size="7" font-family="serif" font-weight="bold">BALUNGAO</text>
+            <text x="30" y="39" text-anchor="middle" fill="#C9A227" font-size="4.5" font-family="serif">PANGASINAN</text>
+            <path d="M18 44 Q30 50 42 44" stroke="#C9A227" stroke-width="1" fill="none"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-top">Bayan ng</span>
+          <span class="logo-main">BALUNGAO</span>
+          <span class="logo-sub">Pangasinan</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Balungao</a>
+        <a href="#events" class="nav-link">Events</a>
+        <a href="#news" class="nav-link">News</a>
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="#contact" class="nav-cta">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 22c1.1 0 2-.9 2-2h-4c0 1.1.9 2 2 2zm6-6v-5c0-3.07-1.64-5.64-4.5-6.32V4c0-.83-.67-1.5-1.5-1.5s-1.5.67-1.5 1.5v.68C7.63 5.36 6 7.92 6 11v5l-2 2v1h16v-1l-2-2z"/></svg>
+          LGU Updates
+        </a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ═══════════════════════════ HOME / HERO ═══════════════════════════ -->
+  <section class="hero" id="home">
+
+    <!-- Video background -->
+    <div class="hero-bg">
+      <video class="hero-video" id="heroVideo" muted playsinline loop preload="auto" disablepictureinpicture>
+        <source src="timelapse.mp4" type="video/mp4" />
+      </video>
+      <div class="hero-overlay"></div>
+      <div class="hero-gradient"></div>
+    </div>
+
+    <!-- Hero text content -->
+    <div class="hero-content">
+      <p class="hero-eyebrow">Official Government Website</p>
+      <h1 class="hero-headline">
+        Escape the Noise.<br />
+        Recharge in Balungao.
+      </h1>
+      <p class="hero-sub">
+        Discover natural wonders, warm hospitality,<br />
+        and a peaceful escape you'll want to come back to.
+      </p>
+      <div class="hero-actions">
+        <a href="#about" class="btn btn-outline-light">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M14 6l-1-2H5v17h2v-7h5l1 2h7V6h-6zm4 8h-4l-1-2H7V6h5l1 2h5v6z"/></svg>
+          Plan Your Visit
+          <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline-light">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          LGU Services
+          <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M8.59 16.59L13.17 12 8.59 7.41 10 6l6 6-6 6z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll down arrow -->
+    <a href="#why-visit" class="hero-scroll" aria-label="Scroll down">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6z"/></svg>
+    </a>
+
+  </section>
+
+  <!-- ═══════════════════════════ WHY VISIT ═══════════════════════════ -->
+  <section class="why-visit" id="why-visit">
+    <div class="lamp-wrap" id="lampWrap">
+
+      <!-- ── Lamp glow stage (absolute, top of section) ── -->
+      <div class="lamp-stage">
+        <div class="lamp-beam lamp-beam-l">
+          <div class="lcover lcover-bot"></div>
+          <div class="lcover lcover-lft"></div>
+        </div>
+        <div class="lamp-beam lamp-beam-r">
+          <div class="lcover lcover-bot"></div>
+          <div class="lcover lcover-rgt"></div>
+        </div>
+        <div class="lamp-glow-lg"></div>
+        <div class="lamp-glow-sm"></div>
+        <div class="lamp-line"></div>
+        <div class="lamp-floor"></div>
+      </div>
+
+      <!-- ── Section title ── -->
+      <div class="lamp-text">
+        <p class="lamp-eyebrow">Discover Balungao</p>
+        <h2 class="lamp-heading">Why Visit Balungao?</h2>
+        <div class="divider">
+          <span></span>
+          <svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#C9A227"/></svg>
+          <span></span>
+        </div>
+      </div>
+
+      <!-- ── 4 Attraction cards lit by the lamp ── -->
+      <div class="lamp-cards">
+
+        <!-- Mt. Balungao -->
+        <div class="lamp-card">
+          <div class="lamp-card-media">
+            <img class="lamp-card-photo" src="mountain image.jpeg" alt="Mt. Balungao" />
+            <div class="lamp-card-tag">Nature</div>
+          </div>
+          <div class="lamp-card-body">
+            <div class="lamp-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M14 6l-1-2H5v17h2v-7h5l1 2h7V6h-6zm4 8h-4l-1-2H7V6h5l1 2h5v6z"/></svg>
+            </div>
+            <h3>Mt. Balungao</h3>
+            <p>Breathtaking views and a rewarding adventure await atop this majestic peak.</p>
+          </div>
+        </div>
+
+        <!-- Hot & Cold Springs — real photo -->
+        <div class="lamp-card">
+          <div class="lamp-card-media">
+            <img class="lamp-card-photo" src="Cottages_with_pools_202604262047.jpeg" alt="Hot and Cold Springs Resort, Balungao" />
+            <div class="lamp-card-tag">Wellness</div>
+          </div>
+          <div class="lamp-card-body">
+            <div class="lamp-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17 8C8 10 5.9 16.17 3.82 21c1.27-.81 2.63-1 4.18-1 4 0 4 2 8 2s4-2 8-2c0-6-2-10-7-12zm-4.17 8c-.82 0-1.5-.67-1.5-1.5s.68-1.5 1.5-1.5 1.5.67 1.5 1.5-.68 1.5-1.5 1.5z"/></svg>
+            </div>
+            <h3>Hot &amp; Cold Springs</h3>
+            <p>Relax and rejuvenate in our natural hot and cold spring resort.</p>
+          </div>
+        </div>
+
+        <!-- Nature & Scenery -->
+        <div class="lamp-card">
+          <div class="lamp-card-media">
+            <img class="lamp-card-photo" src="scenery 1.jpeg" alt="Nature and Scenery in Balungao" />
+            <div class="lamp-card-tag">Scenery</div>
+          </div>
+          <div class="lamp-card-body">
+            <div class="lamp-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+            </div>
+            <h3>Nature &amp; Scenery</h3>
+            <p>A peaceful environment perfect for rest and reconnection with nature.</p>
+          </div>
+        </div>
+
+        <!-- Warm Community -->
+        <div class="lamp-card">
+          <div class="lamp-card-media">
+            <img class="lamp-card-photo" src="warm community.jpg" alt="Warm Community of Balungao" />
+            <div class="lamp-card-tag">Culture</div>
+          </div>
+          <div class="lamp-card-body">
+            <div class="lamp-card-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M16 11c1.66 0 2.99-1.34 2.99-3S17.66 5 16 5c-1.66 0-3 1.34-3 3s1.34 3 3 3zm-8 0c1.66 0 2.99-1.34 2.99-3S9.66 5 8 5C6.34 5 5 6.34 5 8s1.34 3 3 3zm0 2c-2.33 0-7 1.17-7 3.5V19h14v-2.5c0-2.33-4.67-3.5-7-3.5zm8 0c-.29 0-.62.02-.97.05 1.16.84 1.97 1.97 1.97 3.45V19h6v-2.5c0-2.33-4.67-3.5-7-3.5z"/></svg>
+            </div>
+            <h3>Warm Community</h3>
+            <p>Experience the warmth and hospitality of the people of Balungao.</p>
+          </div>
+        </div>
+
+      </div><!-- /lamp-cards -->
+    </div><!-- /lamp-wrap -->
+  </section>
+
+  <!-- ═══════════════════════════ ABOUT ═══════════════════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-media">
+          <div class="about-img-stack">
+            <div class="about-img-main">
+              <video class="about-video" autoplay muted loop playsinline disablepictureinpicture>
+                <source src="Mt Balungao Timelapse.mp4" type="video/mp4" />
+              </video>
+            </div>
+            <div class="about-stat-badge">
+              <span class="stat-num">1st</span>
+              <span class="stat-label">Class Municipality</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <p class="section-eyebrow">About Balungao</p>
+          <h2>A Hidden Gem in the Heart of Pangasinan</h2>
+          <div class="divider left"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#C9A227"/></svg><span></span></div>
+          <p class="about-lead">Balungao is a 1st class municipality in the province of Pangasinan, Philippines — known for its breathtaking mountain landscapes, natural hot and cold springs, and a rich cultural heritage.</p>
+          <p>Nestled at the foot of the Caraballo Mountains, Balungao offers an unparalleled escape from the urban rush. With a population of over 42,000 and a thriving agri-tourism sector, it continues to grow as a premier eco-tourism destination in Northern Luzon.</p>
+          <div class="about-stats">
+            <div class="stat">
+              <span class="stat-value">20</span>
+              <span class="stat-key">Barangays</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-value">42K+</span>
+              <span class="stat-key">Population</span>
+            </div>
+            <div class="stat-divider"></div>
+            <div class="stat">
+              <span class="stat-value">73.25<span style="font-size:1rem">km²</span></span>
+              <span class="stat-key">Land Area</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Explore More →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ ATTRACTIONS BANNER ═══════════════════════════ -->
+  <section class="attractions-banner">
+    <div class="container">
+      <p class="section-eyebrow light">Top Destinations</p>
+      <h2>Explore Our Attractions</h2>
+      <div class="attractions-grid">
+        <div class="attraction-card large">
+          <div class="attraction-bg bg-1"></div>
+          <div class="attraction-body">
+            <span class="attraction-tag">Nature</span>
+            <h3>Mount Balungao</h3>
+            <p>Rise above the clouds and behold the beauty of Pangasinan from its highest peak.</p>
+            <a href="#contact" class="attraction-link">Learn More →</a>
+          </div>
+        </div>
+        <div class="attraction-col">
+          <div class="attraction-card">
+            <div class="attraction-bg bg-2"></div>
+            <div class="attraction-body">
+              <span class="attraction-tag">Wellness</span>
+              <h3>Hot &amp; Cold Springs</h3>
+              <p>Natural thermal springs known for their healing properties.</p>
+              <a href="#contact" class="attraction-link">Learn More →</a>
+            </div>
+          </div>
+          <div class="attraction-card">
+            <div class="attraction-bg bg-3"></div>
+            <div class="attraction-body">
+              <span class="attraction-tag">Culture</span>
+              <h3>Heritage Sites</h3>
+              <p>Colonial-era churches and ancestral homes that tell Balungao's story.</p>
+              <a href="#contact" class="attraction-link">Learn More →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ EVENTS ═══════════════════════════ -->
+  <section class="events" id="events">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-eyebrow">What's Happening</p>
+        <h2>Upcoming Events</h2>
+        <div class="divider"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#C9A227"/></svg><span></span></div>
+        <p class="section-desc">Stay updated on local festivals, government activities, and community events in Balungao.</p>
+      </div>
+      <div class="events-grid">
+        <div class="event-card featured">
+          <div class="event-badge">Featured</div>
+          <div class="event-date-block">
+            <span class="event-month">MAY</span>
+            <span class="event-day">15</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-category">Annual Festival</span>
+            <h3>Alay Lakad Festival</h3>
+            <p>Balungao's grandest annual celebration featuring street dancing, cultural shows, agri-trade fair, and a thanksgiving mass.</p>
+            <div class="event-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Balungao Town Plaza</span>
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg> 8:00 AM – 10:00 PM</span>
+            </div>
+            <a href="#contact" class="btn btn-primary btn-sm">View Details</a>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date-block">
+            <span class="event-month">JUN</span>
+            <span class="event-day">01</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-category">Government</span>
+            <h3>Local Governance Week</h3>
+            <p>A series of transparency forums and public consultations with LGU officials.</p>
+            <div class="event-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Municipal Hall</span>
+            </div>
+            <a href="#contact" class="btn btn-outline-dark btn-sm">View Details</a>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date-block">
+            <span class="event-month">JUN</span>
+            <span class="event-day">12</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-category">National Holiday</span>
+            <h3>Independence Day Celebration</h3>
+            <p>Flag raising ceremony, cultural presentations, and a community parade.</p>
+            <div class="event-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Balungao Town Center</span>
+            </div>
+            <a href="#contact" class="btn btn-outline-dark btn-sm">View Details</a>
+          </div>
+        </div>
+        <div class="event-card">
+          <div class="event-date-block">
+            <span class="event-month">JUL</span>
+            <span class="event-day">04</span>
+            <span class="event-year">2026</span>
+          </div>
+          <div class="event-body">
+            <span class="event-category">Tourism</span>
+            <h3>Eco-Tourism Summit</h3>
+            <p>Bringing together local and regional tourism stakeholders to shape Balungao's future.</p>
+            <div class="event-meta">
+              <span><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg> Community Hall</span>
+            </div>
+            <a href="#contact" class="btn btn-outline-dark btn-sm">View Details</a>
+          </div>
+        </div>
+      </div>
+      <div class="section-cta">
+        <a href="#contact" class="btn btn-primary">View All Events →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ NEWS ═══════════════════════════ -->
+  <section class="news" id="news">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">Latest Updates</p>
+          <h2>News &amp; Announcements</h2>
+          <div class="divider left"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#C9A227"/></svg><span></span></div>
+        </div>
+        <a href="#" class="btn btn-outline-dark">View All News</a>
+      </div>
+      <div class="news-grid">
+        <article class="news-card featured-news">
+          <div class="news-img news-img-1">
+            <span class="news-category-tag">Infrastructure</span>
+          </div>
+          <div class="news-body">
+            <div class="news-date">April 20, 2026</div>
+            <h3>New Farm-to-Market Road Project Breaks Ground in Barangay San Aurelio 2nd</h3>
+            <p>The Local Government Unit of Balungao officially commenced the construction of a 4.2-kilometer farm-to-market road that will connect three barangays to the provincial highway, improving agricultural logistics and community access.</p>
+            <a href="#" class="news-readmore">Read Full Story →</a>
+          </div>
+        </article>
+        <div class="news-list">
+          <article class="news-item">
+            <div class="news-item-img news-img-2"></div>
+            <div class="news-item-body">
+              <span class="news-category-tag small">Health</span>
+              <div class="news-date">April 18, 2026</div>
+              <h4>Free Medical Mission Serves Over 500 Residents</h4>
+              <a href="#" class="news-readmore small">Read More →</a>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-item-img news-img-3"></div>
+            <div class="news-item-body">
+              <span class="news-category-tag small">Tourism</span>
+              <div class="news-date">April 15, 2026</div>
+              <h4>Balungao Named Top Eco-Tourism Destination in Pangasinan</h4>
+              <a href="#" class="news-readmore small">Read More →</a>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-item-img news-img-4"></div>
+            <div class="news-item-body">
+              <span class="news-category-tag small">Agriculture</span>
+              <div class="news-date">April 10, 2026</div>
+              <h4>LGU Distributes Free Seedlings to 300 Farmer-Beneficiaries</h4>
+              <a href="#" class="news-readmore small">Read More →</a>
+            </div>
+          </article>
+          <article class="news-item">
+            <div class="news-item-img news-img-5"></div>
+            <div class="news-item-body">
+              <span class="news-category-tag small">Governance</span>
+              <div class="news-date">April 5, 2026</div>
+              <h4>Mayor Signs Executive Order for Environmental Protection Zone</h4>
+              <a href="#" class="news-readmore small">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ CONTACT ═══════════════════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-header center">
+        <p class="section-eyebrow light">Get In Touch</p>
+        <h2>Contact Us</h2>
+        <div class="divider"><span></span><svg width="12" height="12" viewBox="0 0 12 12"><circle cx="6" cy="6" r="4" fill="#C9A227"/></svg><span></span></div>
+        <p class="section-desc light">We'd love to hear from you. Reach out to the Municipal Government of Balungao for inquiries, concerns, or visit planning.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+            </div>
+            <div>
+              <h4>Address</h4>
+              <p>Municipal Hall, Poblacion,<br />Balungao, Pangasinan 2436</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02L6.62 10.79z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p>(075) 123-4567<br />0917-000-0000</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p>info@balungao.gov.ph<br />mayor@balungao.gov.ph</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M11.99 2C6.47 2 2 6.48 2 12s4.47 10 9.99 10C17.52 22 22 17.52 22 12S17.52 2 11.99 2zM12 20c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm.5-13H11v6l5.25 3.15.75-1.23-4.5-2.67V7z"/></svg>
+            </div>
+            <div>
+              <h4>Office Hours</h4>
+              <p>Monday – Friday<br />8:00 AM – 5:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <h3>Send a Message</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">First Name</label>
+              <input type="text" id="fname" placeholder="Juan" required />
+            </div>
+            <div class="form-group">
+              <label for="lname">Last Name</label>
+              <input type="text" id="lname" placeholder="dela Cruz" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="juan@example.com" required />
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <select id="subject">
+              <option value="">Select a subject</option>
+              <option>Tourism Inquiry</option>
+              <option>Government Services</option>
+              <option>Business Permit</option>
+              <option>Complaint / Concern</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Write your message here…" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
+          </button>
+          <p class="form-note">Your message will be received by the Office of the Mayor.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════ FOOTER ═══════════════════════════ -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <div class="seal seal-sm">
+                <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" fill="#2D5A1B" stroke="#C9A227" stroke-width="2"/><circle cx="30" cy="30" r="22" fill="none" stroke="#C9A227" stroke-width="1"/><text x="30" y="20" text-anchor="middle" fill="#C9A227" font-size="5" font-family="serif" font-weight="bold">BAYAN NG</text><text x="30" y="30" text-anchor="middle" fill="#fff" font-size="7" font-family="serif" font-weight="bold">BALUNGAO</text><text x="30" y="39" text-anchor="middle" fill="#C9A227" font-size="4.5" font-family="serif">PANGASINAN</text></svg>
+              </div>
+              <div>
+                <span class="footer-logo-main">BALUNGAO</span>
+                <span class="footer-logo-sub">Pangasinan</span>
+              </div>
+            </div>
+            <p>The Official Website of the Local Government Unit of Balungao, Pangasinan — your gateway to governance, culture, and natural beauty.</p>
+            <div class="social-links">
+              <a href="#" aria-label="Facebook" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+              </a>
+              <a href="#" aria-label="Twitter" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg>
+              </a>
+              <a href="#" aria-label="YouTube" class="social-btn">
+                <svg viewBox="0 0 24 24" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58zM9.75 15.02V8.98L15.5 12l-5.75 3.02z"/></svg>
+              </a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Balungao</a></li>
+              <li><a href="#events">Events</a></li>
+              <li><a href="#news">News</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>LGU Services</h4>
+            <ul>
+              <li><a href="#">Business Permits</a></li>
+              <li><a href="#">Building Permits</a></li>
+              <li><a href="#">Civil Registry</a></li>
+              <li><a href="#">Social Services</a></li>
+              <li><a href="#">Health Center</a></li>
+              <li><a href="#">Transparency Portal</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Tourism</h4>
+            <ul>
+              <li><a href="#">Mt. Balungao</a></li>
+              <li><a href="#">Hot &amp; Cold Springs</a></li>
+              <li><a href="#">Local Cuisine</a></li>
+              <li><a href="#">Festivals</a></li>
+              <li><a href="#">Accommodations</a></li>
+              <li><a href="#">Travel Guide</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2026 Municipal Government of Balungao, Pangasinan. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Accessibility</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="#2D5A1B"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+    Message sent successfully! We'll get back to you soon.
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
