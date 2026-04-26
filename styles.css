@@ -606,13 +606,20 @@ section { padding: 96px 0; }
 .about { background: var(--white); }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
 .about-media { position: relative; }
-.about-img-stack { position: relative; height: 480px; }
+.about-img-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  height: 520px;
+}
 .about-img-main {
-  position: absolute;
-  inset: 0;
+  width: 100%;
+  flex: 1;
   border-radius: var(--radius-lg);
   overflow: hidden;
   box-shadow: var(--shadow-lg);
+  position: relative;
 }
 
 /* Timelapse video fills the main media block */
@@ -625,16 +632,12 @@ section { padding: 96px 0; }
 }
 
 .about-stat-badge {
-  position: absolute;
-  bottom: 24px;
-  right: -20px;
   background: var(--gold);
   color: var(--dark);
   border-radius: var(--radius);
-  padding: 14px 20px;
+  padding: 12px 22px;
   text-align: center;
   box-shadow: var(--shadow-md);
-  z-index: 3;
 }
 .stat-num { display: block; font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 800; line-height: 1; }
 .stat-label { display: block; font-size: .65rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin-top: 4px; }
